@@ -60,7 +60,3 @@ A team-built RAG chatbot from scratch using free/local tools — sentence-transf
 </p>
 
 ---
-
-<p align="center">
-  <i>Always down to pair, contribute, or just talk shop about AI/backend — feel free to reach out.</i>
-</p>
